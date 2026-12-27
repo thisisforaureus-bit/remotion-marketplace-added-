@@ -1,0 +1,6 @@
+{
+  "name": "remotion-skill",
+  "description": "Remotion video creation and best practices",
+  "version": "1.0.0",
+  "skills": "./.claude/skills/"
+}
