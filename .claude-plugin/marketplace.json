@@ -1,0 +1,13 @@
+{
+  "name": "remotion-custom-marketplace",
+  "owner": {
+    "name": "your-github-username"
+  },
+  "plugins": [
+    {
+      "name": "remotion-skill",
+      "source": "./",
+      "description": "Remotion video creation and best practices"
+    }
+  ]
+}
